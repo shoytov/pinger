@@ -30,7 +30,6 @@ if __name__ == "__main__":
                     downtime_start = None
                 else:
                     logger.debug("Ресурс доступен")
-                    pass
             except (
                 requests.HTTPError,
                 requests.ConnectionError,
