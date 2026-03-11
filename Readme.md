@@ -12,7 +12,12 @@ pip install poetry==2.3.2 && poetry install --no-interaction --no-ansi --no-root
 cp .env.example .env
 ```
 
-В файле .env указать переменные окружения.
+В файле .env указать переменные окружения. Если ресурс закрыт BasicAuth авторизацией, то с переменные среды добавить значения:
+
+```
+AUTH_LOGIN
+AUTH_PASSWORD
+```
 
 Запуск:
 
